@@ -1,4 +1,3 @@
-#Team
 Abhinav Shetty
 Apurva Jadhav
 Arya Adarsha Gautam
