@@ -7,8 +7,8 @@ Nipun Goel
 Priya Garg
 Tejasi Latkar
 
-##Project Leader
+###Project Leader
 Arya Adarsha Gautam
 
-##Project Manager
+###Project Manager
 Nipun Goel
