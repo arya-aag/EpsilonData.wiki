@@ -10,4 +10,4 @@ Tejasi Latkar
 Arya Adarsha Gautam
 
 ###Project Manager
-Nipun Goel
+Priya Garg
